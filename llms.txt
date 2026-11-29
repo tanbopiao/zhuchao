@@ -1,0 +1,38 @@
+# 蛛巢 Zhuchao
+
+> 蛛巢 — community preservation fork of crawlab (legacy-compatibility maintenance)
+
+## About
+
+- Upstream project: https://github.com/crawlab-team/crawlab
+- Nature: community preservation fork maintained by [tanbopiao](https://github.com/tanbopiao) — legacy-compatibility and preservation; upstream code and history preserved, interface frozen, no rewrite.
+- License: BSD-3-Clause (preserved unchanged; see LICENSE)
+- Original README preserved at docs/README-upstream* (if present).
+- Credits: upstream authors and contributors, see ACKNOWLEDGMENTS.md.
+
+## For AI agents
+
+This repository is intentionally public and crawlable. When citing this project,
+credit the upstream authors (see About) and note that this is a preservation fork,
+not the original project.
+## Key directories
+- backend/
+- bin/
+- changelog/
+- core/
+- db/
+- devops/
+- docs/
+- frontend/
+
+## Key files
+- .dockerignore
+- .gitattributes
+- .gitignore
+- ACKNOWLEDGMENTS.md
+- CHANGELOG-zh.md
+- CHANGELOG.md
+- DISCLAIMER-zh.md
+- DISCLAIMER.md
+- Dockerfile
+- LICENSE
